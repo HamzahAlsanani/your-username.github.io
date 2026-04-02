@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أحمد المبرمج | سيرتي الذاتية</title>
+    <link rel="stylesheet" href="cssstyle.css">
+</head>
+<body>
+    <header>
+        <h1>أنا حمزه الصنعاني</h1>
+        <p>مطور برمجيات  | خبرة 5 سنوات</p>
+    </header>
+
+    <section class="about">
+        <h2>نبذة عني</h2>
+        <p>مطور متخصص في React و Node.js، أحول الأفكار إلى تطبيقات سريعة وآمنة.</p>
+    </section>
+
+    <section class="skills">
+        <h2>المهارات</h2>
+        <ul>
+            <li>JavaScript / TypeScript</li>
+            <li>React.js & Next.js</li>
+            <li>Node.js & Express</li>
+            <li>Python (Django)</li>
+            <li>HTML5, CSS3, Tailwind</li>
+        </ul>
+    </section>
+
+    <section class="projects">
+        <h2>أبرز المشاريع</h2>
+        <div class="project-card">
+            <h3>منصة تعليمية</h3>
+            <p>منصة تفاعلية لدروس الفيديو المباشر، تستخدم WebRTC وSocket.io.</p>
+            <a href="#">رابط المشروع</a>
+        </div>
+        <div class="project-card">
+            <h3>لوحة تحكم للتحليل</h3>
+            <p>لوحة تحكم تفاعلية تعرض بيانات حية باستخدام Chart.js وReact.</p>
+            <a href="#">رابط المشروع</a>
+        </div>
+    </section>
+
+    <!-- نموذج طلبات العملاء -->
+    <section class="contact">
+        <h2>أرسل طلبك الآن</h2>
+        <form id="contactForm" action="https://formspree.io/f/xyzabc123" method="POST">
+            <input type="text" name="name" placeholder="الاسم الكامل" required>
+            <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+            <textarea name="message" rows="5" placeholder="وصف المشروع أو متطلباتك" required></textarea>
+            <button type="submit">إرسال الطلب</button>
+            <div id="formStatus"></div>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 أحمد المبرمج - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="jsscript.js"></script>
+</body>
+</html>
